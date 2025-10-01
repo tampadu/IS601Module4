@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual environment
+.venv/
+venv/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# Test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+*.log
+
+# MacOS system files
+.DS_Store
